@@ -23,7 +23,7 @@ Processing, Legacy Modernisation, Event-Driven Architecture, Kafka, Asynchronous
 - **Observability:** Sentry, Grafana, Application Monitoring, Error Tracking
 - **AI/ML:** Machine Learning, NLP, Transformers, RAG, Generative AI
 - **Tools:** Maven, Jira, Eclipse, Visual Studio, PyCharm, Jupyter
-- **AI-assisted development tools:** Cursor, Claude Code Antigravity, Copilot
+- **AI-assisted development tools:** Cursor, Claude Code, Antigravity, Copilot
 
 [LinkedIn](https://linkedin.com/in/vijayalaxmi-bhambure) · [Portfolio](https://vijayalaxmi.bhambure.com) · bhamburevijayalaxmi24@gmail.com
 
