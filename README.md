@@ -6,9 +6,9 @@ Software engineer in Glasgow with 3+ years of experience in Java, Spring Boot, R
 
 ## Projects
 
-- **Local document Q&A.** Indexes PDF, DOCX, TXT, and Markdown on the machine, searches with keywords and vectors, and answers with a local model and the source documents.
-- **arXiv research agent.** Fetches and parses papers, stores them, searches the stored text, and answers with links to the source PDFs.
-- **Mental Health Support Chatbot.** A local support chat. Safety runs before the model, and written checks keep a crisis reply on the helpline.
+- **Local document Q&A:** Indexes PDF, DOCX, TXT, and Markdown on the machine, searches with keywords and vectors, and answers with a local model and the source documents.
+- **arXiv research agent:** Fetches and parses papers, stores them, searches the stored text, and answers with links to the source PDFs.
+- **Mental Health Support Chatbot:** A local support chat. Safety runs before the model, and written checks keep a crisis reply on the helpline.
 
 ## Skills
 
